@@ -1,10 +1,9 @@
 {
   "activity": {
-    "commits": 3299,
-    "prs": 109,
-    "repos_contributed": 28,
+    "commits": 3384,
+    "prs": 112,
+    "repos_contributed": 29,
     "weeks": [
-      16,
       1,
       0,
       0,
@@ -39,7 +38,7 @@
       77,
       57,
       13,
-      87,
+      98,
       60,
       50,
       101,
@@ -50,12 +49,13 @@
       24,
       8,
       183,
-      164,
+      183,
       235,
-      161,
+      165,
       17,
       98,
-      14
+      63,
+      7
     ],
     "languages": [
       {
@@ -89,18 +89,11 @@
       "doi": "10.1107/S1600577518005787"
     },
     {
-      "title": "Quantum dot/liquid crystal composite materials: self-assembly driven by liquid crystal phase transition templating",
-      "venue": "Journal of Materials Chemistry C",
-      "year": 2013,
-      "citations": 85,
-      "doi": "10.1039/c3tc31043d"
-    },
-    {
-      "title": "Tuning Quantum-Dot Organization in Liquid Crystals for Robust Photonic Applications",
-      "venue": "ChemPhysChem",
-      "year": 2014,
-      "citations": 59,
-      "doi": "10.1002/cphc.201301007"
+      "title": "Benchmarking topic models on scientific articles using BERTeley",
+      "venue": "Natural Language Processing Journal",
+      "year": 2024,
+      "citations": 36,
+      "doi": "10.1016/j.nlp.2023.100044"
     },
     {
       "title": "Self-assembled nanoparticle micro-shells templated by liquid crystal sorting",
@@ -110,11 +103,18 @@
       "doi": "10.1039/c4sm02326a"
     },
     {
-      "title": "Benchmarking topic models on scientific articles using BERTeley",
-      "venue": "Natural Language Processing Journal",
-      "year": 2024,
-      "citations": 34,
-      "doi": "10.1016/j.nlp.2023.100044"
+      "title": "Measurement of the 3He spin-structure functions and of neutron (3He) spin-dependent sum rules at 0.035\u202f\u2264\u202fQ2\u202f\u2264\u202f0.24 GeV2",
+      "venue": "Physics Letters B",
+      "year": 2020,
+      "citations": 18,
+      "doi": "10.1016/j.physletb.2020.135428"
+    },
+    {
+      "title": "Measurement of the generalized spin polarizabilities of the neutron in the low-Q2 region",
+      "venue": "Nature Physics",
+      "year": 2021,
+      "citations": 14,
+      "doi": "10.1038/s41567-021-01245-9"
     }
   ]
 }
