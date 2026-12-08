@@ -23,19 +23,19 @@ I build control systems and scientific software for synchrotron beamlines at the
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img alt="Past-year activity: 3384 commits, 112 pull requests, 29 repositories" src="assets/activity-light.svg" width="100%">
+  <img alt="Past-year activity: 3445 commits, 117 pull requests, 27 repositories" src="assets/activity-light.svg" width="100%">
 </picture>
 
 ## Selected publications
 
 - Xi-cam: a versatile interface for data visualization and analysis — *Journal of Synchrotron Radiation*, 2018 · cited 109×
-- Benchmarking topic models on scientific articles using BERTeley — *Natural Language Processing Journal*, 2024 · cited 36×
+- Quantum dot/liquid crystal composite materials: self-assembly driven by liquid crystal phase transition templating — *Journal of Materials Chemistry C*, 2013 · cited 85×
+- Tuning Quantum-Dot Organization in Liquid Crystals for Robust Photonic Applications — *ChemPhysChem*, 2014 · cited 59×
+- Benchmarking topic models on scientific articles using BERTeley — *Natural Language Processing Journal*, 2024 · cited 37×
 - Self-assembled nanoparticle micro-shells templated by liquid crystal sorting — *Soft Matter*, 2015 · cited 35×
-- Measurement of the 3He spin-structure functions and of neutron (3He) spin-dependent sum rules at 0.035 ≤ Q2 ≤ 0.24 GeV2 — *Physics Letters B*, 2020 · cited 18×
-- Measurement of the generalized spin polarizabilities of the neutron in the low-Q2 region — *Nature Physics*, 2021 · cited 14×
 
 <sub>[see all on Google Scholar](https://scholar.google.com/citations?user=HilPbaoAAAAJ)</sub>
 
 ---
 
-<sub>[ORCID](https://orcid.org/0000-0003-0824-8548) · [Google Scholar](https://scholar.google.com/citations?user=HilPbaoAAAAJ) · [LinkedIn](https://www.linkedin.com/in/ronald-pandolfi-39216435) · this page regenerated itself on 2026-12-01 via [GitHub Actions](scripts/build.py)</sub>
+<sub>[ORCID](https://orcid.org/0000-0003-0824-8548) · [Google Scholar](https://scholar.google.com/citations?user=HilPbaoAAAAJ) · [LinkedIn](https://www.linkedin.com/in/ronald-pandolfi-39216435) · this page regenerated itself on 2026-12-08 via [GitHub Actions](scripts/build.py)</sub>
